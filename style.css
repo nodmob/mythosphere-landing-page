@@ -159,7 +159,7 @@ header {
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 64px 120px;
+    padding: 120px;
 }
 
 .call-to-action-subcontainer {
@@ -197,6 +197,18 @@ header {
     font-weight: 700;
     border-radius: 8px;
     padding: 8px 32px;
-
 }
 /* end-call-to-action-section */
+
+/* start-footer */
+.footer-container {
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-container p {
+    color: #e5e7eb;
+}
+/* end-footer */
