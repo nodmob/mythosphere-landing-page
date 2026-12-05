@@ -16,12 +16,23 @@ body {
 a {
     color:#e5e7eb;
 }
+
+header,
+.hero-section-container,
+footer {
+    background-color: #1f2937;
+}
 /* end-css-reset */
 
 /* start-navbar */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
 .nav-container {
     display: flex;
-    background-color: #1f2937;
     justify-content: space-between;
     padding: 0 120px;
     align-items: center;
@@ -46,7 +57,6 @@ a {
     justify-content: space-between;
     align-items: center;
     padding: 64px 120px;
-    background-color: #1f2937;
 }
 
 .hero-header-container {
@@ -116,3 +126,29 @@ a {
     text-align: center;
 }
 /* end-information-section */
+
+/* start-quote-section */
+.quote-section-container {
+    padding: 64px 120px;
+    background-color: #e5e7eb;
+    display: flex;
+    justify-content: center;
+}
+
+.quote-section-subcontainer {
+    width: 900px;
+}
+
+.quote-section-subcontainer q {
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.quote-section-subcontainer p {
+    text-align: right;
+    font-weight: 700;
+    font-size: 20px;
+}
+/* end-quote-section */
