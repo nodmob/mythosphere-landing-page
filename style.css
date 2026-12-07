@@ -186,25 +186,30 @@ footer {
 
 .quote-section {
     padding: 68px 0;
-    background-color: #e5e7eb;
+    background-color: #443b50;
 }
 
 .quote-container {
     max-width: 900px;
     margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
 }
 
 .quote-container q {
     font-size: 36px;
-    color: #1f2937;
+    color: #f1e8d5;
     font-weight: 300;
     font-style: italic;
+    text-align: justify;
 }
 
 .quote-container p {
     text-align: right;
     font-weight: 700;
     font-size: 20px;
+    color: #f1e8d5;
 }
 
 /* -------- CTA SECTION -------- */
