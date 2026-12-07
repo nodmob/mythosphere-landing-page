@@ -39,7 +39,7 @@ footer {
     justify-content: space-between;
     max-width: 1200px;
     margin: 0 auto;
-    padding: 25px 0;
+    padding: 20px 0;
 }
 
 .logo {
@@ -91,13 +91,14 @@ footer {
 
 .hero-content p {
     font-size: 18px;
+    font-weight: 500;
     color: #f1e8d5;
 }
 
-.hero-content button {
+.hero-content a {
     padding: 10px 24px;
+    font-size: 20px;
     font-weight: 700;
-    border: none;
     background-color: #d6b875;
     border-radius: 18px 0;
     color: #263b3a;
@@ -116,6 +117,7 @@ footer {
 
 .information-section {
     padding: 68px 0;
+    background-color: #f1e8d5;
 }
 
 .information-container {
@@ -129,22 +131,55 @@ footer {
 
 .information-container h2 {
     font-size: 36px;
-    color: #1f2937;
+    color: #263b3a;
     font-weight: 900;
 }
 
-.information-image {
+.information-content-container {
     display: flex;
-    gap: 32px;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
 }
 
-.information-image-container img {
+.information-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+}
+
+.information-image {
+    width: 250px;
+    height: 400px;
+}
+
+.information-image img {
     width: 100%;
+    height: 100%;
+    object-fit: cover;
     display: block;
+    border-radius: 80px 0;
 }
 
-.information-image-container p {
+.information-description {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
     text-align: center;
+    gap: 8px;
+}
+
+.information-description h3 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #263b3a;
+}
+
+.information-description p {
+    color: #263b3a;
+    font-weight: 500;
 }
 
 /* -------- QUOTE SECTION -------- */
