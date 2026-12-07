@@ -19,10 +19,6 @@ a {
     color:#e5e7eb;
 }
 
-footer {
-    background-color: #1f2937;
-}
-
 /* ------------------ SECTIONS ------------------ */
 
 /* -------- NAVBAR -------- */
@@ -72,7 +68,7 @@ footer {
     margin: 0 auto;
     display: flex;
     align-items: center;
-    gap: 30px;
+    gap: 32px;
 }
 
 .hero-content {
@@ -150,7 +146,7 @@ footer {
 }
 
 .information-image {
-    width: 250px;
+    width: 280px;
     height: 400px;
 }
 
@@ -179,6 +175,7 @@ footer {
 
 .information-description p {
     color: #263b3a;
+    font-size: 18px;
     font-weight: 500;
 }
 
@@ -216,53 +213,59 @@ footer {
 
 .cta-section {
     padding: 120px 0;
+    background-color: #f1e8d5;
 }
 
 .cta-container {
     max-width: 1200px;
     margin: 0 auto;
-    background-color: #3882f6;
+    background-color: #d6b875;
     display: flex;
     justify-content: space-between;
     align-items: center;
     border-radius: 12px;
     padding: 64px;
+    gap: 40px;
 }
 
 .cta-content {
     display: flex;
     flex-direction: column;
-    gap: 8px;
+    gap: 18px;
 }
 
 .cta-content h3 {
     font-size: 32px;
-    font-weight: 700;
-    color: #f9faf8;
+    font-weight: 900;
+    color: #263b3a;
 }
 
 .cta-content p {
-    color: #e5e7eb;
+    color: #263b3a;
     font-size: 24px;
+    font-weight: 500;
 }
 
-.cta-container button {
-    border: 3px solid #f9faf8;
-    background-color: #3882f6;
-    color: #f9faf8;
-    font-weight: 700;
-    border-radius: 8px;
-    padding: 8px 32px;
+.cta-container a {
+    border: 3px solid #263b3a;
+    color: #263b3a;
+    font-size: 20px;
+    font-weight: 900;
+    border-radius: 24px 0;
+    padding: 16px 30px;
+    flex-shrink: 0;
 }
 
 /* -------- FOOTER -------- */
 
 .footer-container {
-    padding: 35px 0;
+    padding: 30px 0;
+    background-color: #263b3a;
 }
 
 .footer-container p {
     font-size: 18px;
-    color: #e5e7eb;
+    font-weight: 500;
+    color: #f1e8d5;
     text-align: center;
 }
