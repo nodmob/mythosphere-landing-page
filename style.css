@@ -12,15 +12,13 @@
 }
 
 body {
-    font-family: 'Roboto', sans-serif;
+    font-family: 'Cinzel', serif;
 }
 
 a {
     color:#e5e7eb;
 }
 
-.navbar,
-.hero-section,
 footer {
     background-color: #1f2937;
 }
@@ -33,6 +31,7 @@ footer {
     position: sticky;
     top: 0;
     z-index: 1000;
+    background-color: #263b3a;
 }
 
 .nav-container {
@@ -40,12 +39,12 @@ footer {
     justify-content: space-between;
     max-width: 1200px;
     margin: 0 auto;
-    padding: 35px 0;
+    padding: 25px 0;
 }
 
 .logo {
-    font-size: 24px;
-    color: #f9faf8;
+    font-size: 32px;
+    color: #f1e8d5;
     font-weight: 900;
 }
 
@@ -55,10 +54,17 @@ footer {
     gap: 24px;
 }
 
+.nav-links li a {
+    font: 24px;
+    font-weight: 700;
+    color: #f1e8d5;
+}
+
 /* -------- HERO SECTION -------- */
 
 .hero-section {
     padding: 68px 0;
+    background-color: #263b3a;
 }
 
 .hero-container {
@@ -66,6 +72,7 @@ footer {
     margin: 0 auto;
     display: flex;
     align-items: center;
+    gap: 30px;
 }
 
 .hero-content {
@@ -78,22 +85,22 @@ footer {
 
 .hero-content h1 {
     font-size: 48px;
-    color: #f9faf8;
+    color: #f1e8d5;
     font-weight: 900;
 }
 
 .hero-content p {
     font-size: 18px;
-    color: #f9faf8;
+    color: #f1e8d5;
 }
 
 .hero-content button {
     padding: 10px 24px;
     font-weight: 700;
     border: none;
-    background-color: #3882f6;
-    border-radius: 8px;
-    color: #f9faf8;
+    background-color: #d6b875;
+    border-radius: 18px 0;
+    color: #263b3a;
 }
 
 .hero-image {
