@@ -10,7 +10,7 @@ This project was created as part of The Odin Project's Foundations course to dem
 
 ## Live Demo
 
-View Live Demo
+[View Live Demo](https://nodmob.github.io/mythosphere-landing-page/)
 
 ## Features
 
